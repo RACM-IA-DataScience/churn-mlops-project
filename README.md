@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="RACM — Predicción de Churn: MLOps en Telecomunicaciones" width="100%" />
+</p>
+
 # 📡 Proyecto MLOps: Predicción de Churn en Telecomunicaciones
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue)
